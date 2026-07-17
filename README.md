@@ -34,3 +34,4 @@ Răspuns:
 GET /:cod
 
 Te redirecționează automat către URL-ul original.
+Made by EDW
